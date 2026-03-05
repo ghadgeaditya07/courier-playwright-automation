@@ -1,0 +1,54 @@
+Fixture setup failed: page.waitForSelector: Test timeout of 60000ms exceeded.
+Call log:
+  - waiting for locator('textbox[placeholder="Email address"]') to be visible
+
+    at LoginPage.waitForElement (/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/pages/BasePage.ts:33:21)
+    at LoginPage.navigateToLogin (/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/pages/LoginPage.ts:25:16)
+    at LoginPage.login (/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/pages/LoginPage.ts:66:5)
+    at Object.authenticatedPage (/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/fixtures/authenticated-user.fixture.ts:28:7) {
+  Symbol(step): {
+    location: {
+      file: '/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/pages/BasePage.ts',
+      line: 33,
+      column: 21,
+      function: 'LoginPage.waitForElement'
+    },
+    category: 'pw:api',
+    title: `Wait for selector locator('textbox[placeholder="Email address"]')`,
+    apiName: 'page.waitForSelector',
+    params: {
+      selector: 'textbox[placeholder="Email address"]',
+      state: 'visible',
+      timeout: 120000
+    },
+    group: undefined,
+    stepId: 'pw:api@38',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@38',
+      _title: `Wait for selector locator('textbox[placeholder="Email address"]')`,
+      _parentStep: [TestStepInfoImpl],
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1772713386907,
+    error: {
+      message: 'Error: page.waitForSelector: Test timeout of 60000ms exceeded.\n' +
+        'Call log:\n' +
+        `\x1B[2m  - waiting for locator('textbox[placeholder="Email address"]') to be visible\x1B[22m\n`,
+      stack: 'Error: page.waitForSelector: Test timeout of 60000ms exceeded.\n' +
+        'Call log:\n' +
+        `\x1B[2m  - waiting for locator('textbox[placeholder="Email address"]') to be visible\x1B[22m\n` +
+        '\n' +
+        '    at LoginPage.waitForElement (/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/pages/BasePage.ts:33:21)\n' +
+        '    at LoginPage.navigateToLogin (/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/pages/LoginPage.ts:25:16)\n' +
+        '    at LoginPage.login (/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/pages/LoginPage.ts:66:5)\n' +
+        '    at Object.authenticatedPage (/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/fixtures/authenticated-user.fixture.ts:28:7)',
+      cause: undefined
+    }
+  }
+}

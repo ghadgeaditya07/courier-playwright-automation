@@ -1,0 +1,261 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic:
+    - generic:
+      - generic:
+        - img
+  - generic [ref=e5]:
+    - generic [ref=e8]:
+      - img [ref=e11]
+      - generic [ref=e12]:
+        - img [ref=e15]
+        - generic [ref=e18]:
+          - generic [ref=e19]:
+            - generic [ref=e21]: Application
+            - generic [ref=e22]:
+              - link "MM Dashboard" [ref=e24] [cursor=pointer]:
+                - /url: "#/scDashboard"
+                - img [ref=e25]: dashboard
+                - generic [ref=e26]: MM Dashboard
+              - link "Adhoc Update" [ref=e28] [cursor=pointer]:
+                - /url: "#/adhocUpdate"
+                - img [ref=e29]: update
+                - generic [ref=e30]: Adhoc Update
+              - link "Facility Operations" [ref=e32] [cursor=pointer]:
+                - /url: "#/facilityoperation"
+                - img [ref=e33]: shopping_cart
+                - generic [ref=e34]: Facility Operations
+              - link "stationMetrics" [ref=e36] [cursor=pointer]:
+                - /url: "#/stationMetrics"
+                - img [ref=e37]: extension
+                - generic [ref=e38]: stationMetrics
+              - link "GenericShipmentReport" [ref=e40] [cursor=pointer]:
+                - /url: "#/genericShipmentReport"
+                - img [ref=e41]: recent_actors
+                - generic [ref=e42]: GenericShipmentReport
+              - link "track Bag" [ref=e44] [cursor=pointer]:
+                - /url: "#/trackbag"
+                - img [ref=e45]: control_camera
+                - generic [ref=e46]: track Bag
+              - link "Track Shipment" [ref=e48] [cursor=pointer]:
+                - /url: "#/trackshipment"
+                - img [ref=e49]: search
+                - generic [ref=e50]: Track Shipment
+              - link "Facility-Pulse" [ref=e52] [cursor=pointer]:
+                - /url: "#/facilitypulse"
+                - img [ref=e53]: timeline
+                - generic [ref=e54]: Facility-Pulse
+              - link "Track Facility" [ref=e56] [cursor=pointer]:
+                - /url: "#/trackFacility"
+                - img [ref=e57]: receipt
+                - generic [ref=e58]: Track Facility
+              - link "Shipment Rollback" [ref=e60] [cursor=pointer]:
+                - /url: "#/rollbackShipment"
+                - img [ref=e61]: assignment_return
+                - generic [ref=e62]: Shipment Rollback
+              - link "Facility List" [ref=e64] [cursor=pointer]:
+                - /url: "#/facilityList"
+                - img [ref=e65]: people_alt
+                - generic [ref=e66]: Facility List
+              - link "Calling Service List" [ref=e68] [cursor=pointer]:
+                - /url: "#/callingServiceList"
+                - img [ref=e69]: call
+                - generic [ref=e70]: Calling Service List
+              - link "Trip List" [ref=e72] [cursor=pointer]:
+                - /url: "#/tripList"
+                - img [ref=e73]: update
+                - generic [ref=e74]: Trip List
+              - link "Shipment Issue List" [ref=e76] [cursor=pointer]:
+                - /url: "#/shipmentIssueList"
+                - img [ref=e77]: error_outline
+                - generic [ref=e78]: Shipment Issue List
+              - link "Vehicle Challan List" [ref=e80] [cursor=pointer]:
+                - /url: "#/vehicleChallanList"
+                - img [ref=e81]: update
+                - generic [ref=e82]: Vehicle Challan List
+              - link "Stn Cash" [ref=e84] [cursor=pointer]:
+                - /url: "#/stnCashDeposition"
+                - img [ref=e85]: attach_money
+                - generic [ref=e86]: Stn Cash
+              - link "RTO Update" [ref=e88] [cursor=pointer]:
+                - /url: "#/rto-update"
+                - img [ref=e89]: update
+                - generic [ref=e90]: RTO Update
+              - link "Inscan To Bagging" [ref=e92] [cursor=pointer]:
+                - /url: "#/inscanToBagging"
+                - img [ref=e93]: next_week
+                - generic [ref=e94]: Inscan To Bagging
+              - link "Inscan To Bagging Poc" [ref=e96] [cursor=pointer]:
+                - /url: "#/inscanToBaggingPoc"
+                - img [ref=e97]: next_week
+                - generic [ref=e98]: Inscan To Bagging Poc
+              - link "Transporter Route Config" [ref=e100] [cursor=pointer]:
+                - /url: "#/transporter-route-config"
+                - img [ref=e101]: update
+                - generic [ref=e102]: Transporter Route Config
+              - link "Carrier Lane" [ref=e104] [cursor=pointer]:
+                - /url: "#/carrierLane"
+                - img [ref=e105]: dashboard
+                - generic [ref=e106]: Carrier Lane
+              - link "Shipment Bulk Update" [ref=e108] [cursor=pointer]:
+                - /url: "#/shipment-bulk-update"
+                - img [ref=e109]: update
+                - generic [ref=e110]: Shipment Bulk Update
+              - link "Libera Reports" [ref=e112] [cursor=pointer]:
+                - /url: "#/libera-lights-report"
+                - img [ref=e113]: pets
+                - generic [ref=e114]: Libera Reports
+              - link "User Management" [ref=e116] [cursor=pointer]:
+                - /url: "#/user-management"
+                - img [ref=e117]: people_alt
+                - generic [ref=e118]: User Management
+              - link "Bulk Upload Requests" [ref=e120] [cursor=pointer]:
+                - /url: "#/bulkUploadRequests"
+                - img [ref=e121]: cloud_upload
+                - generic [ref=e122]: Bulk Upload Requests
+              - link "Adhoc Bag Update" [ref=e124] [cursor=pointer]:
+                - /url: "#/adhoc-bag-update"
+                - img [ref=e125]: timeline
+                - generic [ref=e126]: Adhoc Bag Update
+              - link "Mail Bag List" [ref=e128] [cursor=pointer]:
+                - /url: "#/mail-bag-list"
+                - img [ref=e129]: timeline
+                - generic [ref=e130]: Mail Bag List
+              - link "Mail Bag Details" [ref=e132] [cursor=pointer]:
+                - /url: "#/mail-bag-details"
+                - img [ref=e133]: timeline
+                - generic [ref=e134]: Mail Bag Details
+              - link "Sort Screen V2" [ref=e136] [cursor=pointer]:
+                - /url: "#/scSortScreenV2"
+                - generic [ref=e137]: Sort Screen V2
+              - link "Station Action" [ref=e139] [cursor=pointer]:
+                - /url: "#/station-action"
+                - img [ref=e140]: home
+                - generic [ref=e141]: Station Action
+              - link "Station Management" [ref=e143] [cursor=pointer]:
+                - /url: "#/station-management"
+                - img [ref=e144]: home
+                - generic [ref=e145]: Station Management
+              - link "Assign Shipments" [ref=e147] [cursor=pointer]:
+                - /url: "#/assignmentshipment"
+                - img [ref=e148]: assignment_turned_in
+                - generic [ref=e149]: Assign Shipments
+              - link "DA Action Panel" [ref=e151] [cursor=pointer]:
+                - /url: "#/statusupdate"
+                - img [ref=e152]: update
+                - generic [ref=e153]: DA Action Panel
+              - link "Reports" [ref=e155] [cursor=pointer]:
+                - /url: "#/reports"
+                - img [ref=e156]: pets
+                - generic [ref=e157]: Reports
+          - generic [ref=e160]: Lists
+    - generic [ref=e164]:
+      - generic [ref=e167]:
+        - generic [ref=e175] [cursor=pointer]:
+          - img [ref=e176]: settings
+          - generic [ref=e177]: Operations
+        - generic [ref=e178]:
+          - button "Toggle quick panel" [ref=e179] [cursor=pointer]:
+            - img [ref=e181]: search
+          - button "0" [ref=e182] [cursor=pointer]:
+            - generic [ref=e183]:
+              - img [ref=e184]: notifications_none
+              - generic [ref=e185]: "0"
+          - button "Help" [ref=e186] [cursor=pointer]:
+            - img [ref=e188]: help_outline
+          - button "Information" [ref=e189] [cursor=pointer]:
+            - img [ref=e191]: info
+          - link "LabelGeeratorLogo" [ref=e193]:
+            - /url: https://doha-liberaduo.elasticrun.in/desk#label-generator
+            - img "LabelGeeratorLogo" [ref=e194] [cursor=pointer]
+          - link "PraveshLogo" [ref=e196]:
+            - /url: https://doha-crun.elasticrun.in/rapid_onboarding
+            - img "PraveshLogo" [ref=e197]
+          - link "NivaRunLogo" [ref=e199]:
+            - /url: https://doha-nivarun.elasticrun.in/support/tickets/new?appname=libera.elasticrun.in
+            - img "NivaRunLogo" [ref=e200]
+          - button "msmm00570@nomail.com (NO STATION ASSIGNED)" [active] [ref=e201] [cursor=pointer]:
+            - generic [ref=e202]:
+              - text: msmm00570@nomail.com (NO STATION ASSIGNED)
+              - img [ref=e203]: perm_identity
+      - generic [ref=e206]:
+        - paragraph [ref=e214]: New Alert Message Display area
+        - generic [ref=e220]:
+          - tablist [ref=e223]:
+            - generic [ref=e224]:
+              - tab "Receive Shipments & Pickup Assignment" [ref=e225] [cursor=pointer]: Receive Shipments & Pickup Assignment
+              - tab "Sort Shipments/Bags" [selected] [ref=e226] [cursor=pointer]: Sort Shipments/Bags
+              - tab "Out on Road" [ref=e227] [cursor=pointer]: Out on Road
+              - tab "Cash Pendency" [ref=e228] [cursor=pointer]: Cash Pendency
+              - tab "Forward Or Return Shipments" [ref=e229] [cursor=pointer]: Forward Or Return Shipments
+              - tab "0 POD Upload POD" [ref=e230] [cursor=pointer]:
+                - generic [ref=e231]: 0 POD
+                - text: Upload POD
+              - tab "BTS" [ref=e232] [cursor=pointer]: BTS
+          - generic [ref=e234]:
+            - tabpanel "Receive Shipments & Pickup Assignment" [ref=e235]
+            - tabpanel "Sort Shipments/Bags" [ref=e237]:
+              - generic [ref=e243]:
+                - generic [ref=e247]:
+                  - generic [ref=e248]:
+                    - generic [ref=e252]:
+                      - textbox "Tracking ID" [ref=e253]
+                      - generic:
+                        - generic: Tracking ID
+                    - button [ref=e254] [cursor=pointer]:
+                      - img [ref=e256]: lock_open
+                  - button "Finish" [ref=e258] [cursor=pointer]
+                - generic [ref=e261]:
+                  - radiogroup "Select an option" [ref=e263]:
+                    - generic [ref=e265] [cursor=pointer]:
+                      - radio "Shipment" [checked] [ref=e269]
+                      - generic [ref=e270]: Shipment
+                    - generic [ref=e272] [cursor=pointer]:
+                      - radio "Bag" [ref=e276]
+                      - generic [ref=e277]: Bag
+                  - generic [ref=e278]:
+                    - generic [ref=e279]:
+                      - 'heading "Shipments Scanned : 0" [level=1] [ref=e280]'
+                      - 'heading "Sector : -" [level=1] [ref=e281]'
+                      - 'heading "Areas : -" [level=1] [ref=e282]'
+                    - generic [ref=e287] [cursor=pointer]:
+                      - listbox "Sort By" [ref=e288]:
+                        - generic [ref=e291]: Destination Station
+                      - generic:
+                        - generic: Sort By
+                  - separator [ref=e294]
+                  - generic [ref=e296]:
+                    - heading "Tracking Summary :" [level=1] [ref=e297]
+                    - generic [ref=e298]:
+                      - generic [ref=e299]: "Tracking ID :"
+                      - generic [ref=e300]: "-"
+                    - generic [ref=e301]:
+                      - generic [ref=e302]: "EDD :"
+                      - generic [ref=e303]: "-"
+                    - generic [ref=e304]:
+                      - generic [ref=e305]: "Attempted Count :"
+                      - generic [ref=e306]: "0"
+                    - generic [ref=e307]:
+                      - generic [ref=e308]: "Out On Road Count :"
+                      - generic [ref=e309]: "0"
+                    - generic [ref=e310]:
+                      - generic [ref=e311]: "Shipment Status :"
+                      - generic [ref=e312]: "-"
+                    - generic [ref=e313]:
+                      - generic [ref=e314]: "Is Seller Return :"
+                      - generic [ref=e315]: "-"
+                    - generic [ref=e316]:
+                      - generic [ref=e317]: "Is Rejected :"
+                      - generic [ref=e318]: "-"
+                  - separator [ref=e319]
+                  - generic [ref=e321]:
+                    - heading "Handling Instructions" [level=1] [ref=e322]
+                    - paragraph [ref=e323]: .
+            - tabpanel "Out on Road" [ref=e324]
+            - tabpanel "Cash Pendency" [ref=e326]
+            - tabpanel "Forward Or Return Shipments" [ref=e328]
+            - tabpanel "0 POD Upload POD" [ref=e330]
+            - tabpanel "BTS" [ref=e332]
+```

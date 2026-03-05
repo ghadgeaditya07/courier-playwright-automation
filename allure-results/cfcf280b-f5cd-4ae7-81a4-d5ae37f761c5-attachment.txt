@@ -1,0 +1,79 @@
+
+=== Found 5 input fields ===
+
+Input 1:
+  type: text
+  name: null
+  id: login_email
+  placeholder: Email address
+  data-testid: null
+    
+
+Input 2:
+  type: password
+  name: null
+  id: login_password
+  placeholder: Password
+  data-testid: null
+    
+
+Input 3:
+  type: text
+  name: null
+  id: signup_fullname
+  placeholder: Full Name
+  data-testid: null
+    
+
+Input 4:
+  type: email
+  name: null
+  id: signup_email
+  placeholder: Email address
+  data-testid: null
+    
+
+Input 5:
+  type: email
+  name: null
+  id: forgot_email
+  placeholder: Email address
+  data-testid: null
+    
+
+=== Found 4 buttons ===
+
+Button 1:
+  text: 
+						
+					
+  type: button
+  id: null
+  data-testid: null
+    
+
+Button 2:
+  text: 
+				Sign in
+  type: submit
+  id: null
+  data-testid: null
+    
+
+Button 3:
+  text: Sign up
+  type: submit
+  id: null
+  data-testid: null
+    
+
+Button 4:
+  text: Send Password
+  type: submit
+  id: null
+  data-testid: null
+    
+
+=== Page Info ===
+URL: https://doha-liberaduo.elasticrun.in/admin#login
+Title: Login

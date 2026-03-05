@@ -1,0 +1,2 @@
+[    2012ms] [ERROR] WebSocket connection to 'wss://doha-liberaduo.elasticrun.in/socket.io/?origin=https%3A%2F%2Fdoha-liberaduo.elasticrun.in&EIO=3&transport=websocket' failed: Invalid frame header @ https://doha-liberaduo.elasticrun.in/assets/frappe/js/lib/socket.io.min.js:1
+[    3426ms] [ERROR] WebSocket connection to 'wss://doha-liberaduo.elasticrun.in/socket.io/?origin=https%3A%2F%2Fdoha-liberaduo.elasticrun.in&EIO=3&transport=websocket' failed: Invalid frame header @ https://doha-liberaduo.elasticrun.in/assets/frappe/js/lib/socket.io.min.js:1

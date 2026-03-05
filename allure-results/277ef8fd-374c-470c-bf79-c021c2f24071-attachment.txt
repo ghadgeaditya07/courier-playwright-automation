@@ -1,0 +1,5 @@
+✓ Login successful
+✓ Redirected from login page. Current URL: https://doha-liberaduo.elasticrun.in/libera-duo#/
+Attempting to select facility: msdl
+✓ Facility dropdown opened
+mat-select-panel not found, trying alternate selectors...

@@ -1,0 +1,8 @@
+✓ Login successful
+✓ Redirected from login page. Current URL: https://doha-liberaduo.elasticrun.in/libera-duo#/facilityoperation
+Attempting to select facility: msdl
+✓ Facility dropdown clicked
+No .mat-option elements found, trying alternate selectors...
+No [role="option"] elements found, trying span in dropdown...
+Found 0 options in dropdown
+Total elements on page: 893

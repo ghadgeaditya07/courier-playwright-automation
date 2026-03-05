@@ -1,0 +1,391 @@
+{
+  "config": {
+    "configFile": "/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/playwright.config.ts",
+    "rootDir": "/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "reports/html"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/json/results.json"
+        }
+      ],
+      [
+        "/Users/user_1/Playwright Automation/CourierPortal_Playwright_Automation/node_modules/allure-playwright/dist/cjs/index.js",
+        null
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.2",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "ui/diagnostic-home.spec.ts",
+      "file": "ui/diagnostic-home.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Diagnostic: Inspect Home Page After Login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13434,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "\n=== Home Page Info ===\n"
+                    },
+                    {
+                      "text": "URL: https://doha-liberaduo.elasticrun.in/libera-duo#/facilityoperation\n"
+                    },
+                    {
+                      "text": "Title: Libera Duo\n"
+                    },
+                    {
+                      "text": "\n=== Found 0 select elements ===\n"
+                    },
+                    {
+                      "text": "\n=== Found 0 elements with 'facility' ===\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-03-05T12:28:31.400Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4bc819a650b1fcfac6a6-75168e5327de2f4d7cba",
+          "file": "ui/diagnostic-home.spec.ts",
+          "line": 10,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "ui/diagnostic.spec.ts",
+      "file": "ui/diagnostic.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Diagnostic: Inspect Login Page Elements",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5890,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "\n=== Found 5 input fields ===\n"
+                    },
+                    {
+                      "text": "\nInput 1:\n  type: text\n  name: null\n  id: login_email\n  placeholder: Email address\n  data-testid: null\n    \n"
+                    },
+                    {
+                      "text": "\nInput 2:\n  type: password\n  name: null\n  id: login_password\n  placeholder: Password\n  data-testid: null\n    \n"
+                    },
+                    {
+                      "text": "\nInput 3:\n  type: text\n  name: null\n  id: signup_fullname\n  placeholder: Full Name\n  data-testid: null\n    \n"
+                    },
+                    {
+                      "text": "\nInput 4:\n  type: email\n  name: null\n  id: signup_email\n  placeholder: Email address\n  data-testid: null\n    \n"
+                    },
+                    {
+                      "text": "\nInput 5:\n  type: email\n  name: null\n  id: forgot_email\n  placeholder: Email address\n  data-testid: null\n    \n"
+                    },
+                    {
+                      "text": "\n=== Found 4 buttons ===\n"
+                    },
+                    {
+                      "text": "\nButton 1:\n  text: \n\t\t\t\t\t\t\n\t\t\t\t\t\n  type: button\n  id: null\n  data-testid: null\n    \n"
+                    },
+                    {
+                      "text": "\nButton 2:\n  text: \n\t\t\t\tSign in\n  type: submit\n  id: null\n  data-testid: null\n    \n"
+                    },
+                    {
+                      "text": "\nButton 3:\n  text: Sign up\n  type: submit\n  id: null\n  data-testid: null\n    \n"
+                    },
+                    {
+                      "text": "\nButton 4:\n  text: Send Password\n  type: submit\n  id: null\n  data-testid: null\n    \n"
+                    },
+                    {
+                      "text": "\n=== Page Info ===\n"
+                    },
+                    {
+                      "text": "URL: https://doha-liberaduo.elasticrun.in/admin#login\n"
+                    },
+                    {
+                      "text": "Title: Login\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-03-05T12:28:31.395Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7a6492f7b362ce9083d7-d6a7afdf8f443fa82c7f",
+          "file": "ui/diagnostic.spec.ts",
+          "line": 9,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "ui/login-home.spec.ts",
+      "file": "ui/login-home.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Login and Home Page Tests",
+          "file": "ui/login-home.spec.ts",
+          "line": 9,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-001: User should successfully login with valid credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 9928,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-05T12:28:31.403Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a2d3db831552d367d7c1-4a18d1e901d3450b86f1",
+              "file": "ui/login-home.spec.ts",
+              "line": 15,
+              "column": 7
+            },
+            {
+              "title": "TC-002: Home page should display all required elements and facility selection should work",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 16610,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✓ Login successful\n"
+                        },
+                        {
+                          "text": "✓ Redirected from login page. Current URL: https://doha-liberaduo.elasticrun.in/libera-duo#/facilityoperation\n"
+                        },
+                        {
+                          "text": "\n=== Selecting Facility: MSDL (Meesho Delhi) ===\n"
+                        },
+                        {
+                          "text": "Step 1: Clicking facility dropdown...\n"
+                        },
+                        {
+                          "text": "✓ Facility dropdown opened\n"
+                        },
+                        {
+                          "text": "Step 2: Waiting for facility options to render...\n"
+                        },
+                        {
+                          "text": "Step 3: Looking for facility \"MSDL (Meesho Delhi)\"...\n"
+                        },
+                        {
+                          "text": "✓ Found facility option \"MSDL (Meesho Delhi)\"\n"
+                        },
+                        {
+                          "text": "Step 4: Clicking facility option...\n"
+                        },
+                        {
+                          "text": "✓ Facility option clicked\n"
+                        },
+                        {
+                          "text": "Step 5: Waiting for dropdown to close...\n"
+                        },
+                        {
+                          "text": "Step 6: Clicking \"Select Facility\" button...\n"
+                        },
+                        {
+                          "text": "✓ Select Facility button clicked\n"
+                        },
+                        {
+                          "text": "Step 7: Waiting for facility selection to complete...\n"
+                        },
+                        {
+                          "text": "✓✓✓ Facility \"MSDL (Meesho Delhi)\" selected and confirmed successfully!\n\n"
+                        },
+                        {
+                          "text": "✓ Test completed: Facility selected successfully\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-05T12:28:31.387Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a2d3db831552d367d7c1-b8d35fcc8b80ed1f4a2e",
+              "file": "ui/login-home.spec.ts",
+              "line": 46,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-03-05T12:28:30.700Z",
+    "duration": 19350.906,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

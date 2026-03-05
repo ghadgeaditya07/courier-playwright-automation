@@ -1,0 +1,48 @@
+{
+  "name": "courierportal_playwright_automation",
+  "version": "1.0.0",
+  "description": "Playwright Automation Framework with POM design pattern",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:master": "playwright test --grep @master",
+    "test:sanity": "playwright test --grep @sanity",
+    "test:regression": "playwright test --grep @regression",
+    "test:datadriven": "playwright test --grep @datadriven",
+    "test:master:headed": "playwright test --grep @master --headed",
+    "test:sanity:headed": "playwright test --grep @sanity --headed",
+    "test:regression:headed": "playwright test --grep @regression --headed",
+    "test:master:debug": "playwright test --grep @master --debug",
+    "test:sanity:debug": "playwright test --grep @sanity --debug",
+    "test:regression:debug": "playwright test --grep @regression --debug",
+    "test:debug": "playwright test --debug",
+    "test:headed": "playwright test --headed",
+    "allure:report": "allure generate ./allure-results -o ./allure-report --clean",
+    "allure:open": "allure open ./allure-report",
+    "allure:clean": "rm -rf ./allure-results ./allure-report",
+    "test:clean": "rm -rf ./reports ./test-results",
+    "test:ci": "playwright test --workers=1 --reporter=json,html,allure-playwright"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "pom",
+    "allure",
+    "e2e"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.3",
+    "allure-playwright": "^3.5.0"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.3.0",
+    "csv-parse": "^6.1.0",
+    "dotenv": "^16.4.5",
+    "xlsx": "^0.18.5"
+  }
+}

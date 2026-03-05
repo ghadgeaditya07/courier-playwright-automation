@@ -1,0 +1,2 @@
+✓ Login successful
+✓ Redirected from login page. Current URL: https://doha-liberaduo.elasticrun.in/libera-duo#/facilityoperation

@@ -1,0 +1,1 @@
+✗ Error selecting facility: Error: No facility options found in dropdown. Check if dropdown is properly rendered.

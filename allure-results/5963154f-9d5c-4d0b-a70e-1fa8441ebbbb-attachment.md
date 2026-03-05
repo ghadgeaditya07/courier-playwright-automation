@@ -1,0 +1,50 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - navigation [ref=e5]:
+        - generic [ref=e6]:
+          - generic [ref=e7]:
+            - link "Home" [ref=e8] [cursor=pointer]:
+              - /url: /
+            - generic: 
+          - list [ref=e9]:
+            - listitem [ref=e10]:
+              - link "Login" [ref=e11] [cursor=pointer]:
+                - /url: /login
+    - generic [ref=e23]:
+      - form [ref=e25]:
+        - generic [ref=e26]: Sign In
+        - textbox "Email address" [ref=e27]
+        - generic [ref=e28]:
+          - textbox "Password" [ref=e29]
+          - generic [ref=e30]: 
+        - button "Sign in" [ref=e31] [cursor=pointer]
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - heading "Or login with" [level=6] [ref=e34]
+          - paragraph [ref=e35]:
+            - link "Frappe-CAS" [ref=e36] [cursor=pointer]:
+              - /url: https://doha-cas.elasticrun.in/api/method/frappe.integrations.oauth2.authorize?redirect_uri=https%3A%2F%2Fdoha-liberaduo.elasticrun.in%2Fapi%2Fmethod%2Ffrappe.www.login.login_via_frappe&state=eyJzaXRlIjogImh0dHBzOi8vZG9oYS1saWJlcmFkdW8uZWxhc3RpY3J1bi5pbiIsICJ0b2tlbiI6ICIyZTkzNzU4YTM0M2FmNmU5NTgyMzdmMTgxYzVkMTEwYzE1MzNlMTljZjAwZDkzMDU4NzAyZTUwOCIsICJyZWRpcmVjdF90byI6IG51bGx9&response_type=code&scope=openid&force_otp_login=true&client_id=94acc5d1a2
+              - img [ref=e37]
+              - text: Frappe-CAS
+            - link "Frappe" [ref=e38] [cursor=pointer]:
+              - /url: https://doha-cas.elasticrun.in/api/method/frappe.integrations.oauth2.authorize?redirect_uri=https%3A%2F%2Fdoha-liberaduo.elasticrun.in%2Fapi%2Fmethod%2Ffrappe.www.login.login_via_frappe&state=eyJzaXRlIjogImh0dHBzOi8vZG9oYS1saWJlcmFkdW8uZWxhc3RpY3J1bi5pbiIsICJ0b2tlbiI6ICJhOTQzNDM2OTM2NzgyM2I0NDk1YTAxODEwZmFiZWJlOTQyNzBmY2I4ZjQ1NDEzNTU3NzkzZGNjYSIsICJyZWRpcmVjdF90byI6IG51bGx9&response_type=code&scope=openid&client_id=94acc5d1a2
+              - img [ref=e39]
+              - text: Frappe
+            - link " Google" [ref=e40] [cursor=pointer]:
+              - /url: https://accounts.google.com/o/oauth2/auth?redirect_uri=https%3A%2F%2Fdoha-liberaduo.elasticrun.in%2Fapi%2Fmethod%2Ffrappe.www.login.login_via_google&state=eyJzaXRlIjogImh0dHBzOi8vZG9oYS1saWJlcmFkdW8uZWxhc3RpY3J1bi5pbiIsICJ0b2tlbiI6ICIwMTZkZDI5ZmMxZmRjZjNhMWQ1N2Y5YjA3YWM1NjRmYWIxNjVlMDE5MjUwYTMxZDcyNDVmN2U3YyIsICJyZWRpcmVjdF90byI6IG51bGx9&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&client_id=814761155468-7uuk7toj5iv4odhvd55mg8qqb2amvivp.apps.googleusercontent.com
+              - generic [ref=e41]: 
+              - text: Google
+        - paragraph [ref=e42]:
+          - link "Don't have an account? Sign up" [ref=e43] [cursor=pointer]:
+            - /url: "#signup"
+        - paragraph [ref=e44]:
+          - link "Forgot Password?" [ref=e45] [cursor=pointer]:
+            - /url: "#forgot"
+  - contentinfo [ref=e47]:
+    - link "Built on Frappe" [ref=e56] [cursor=pointer]:
+      - /url: https://frappe.io
+```
