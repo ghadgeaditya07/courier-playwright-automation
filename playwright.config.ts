@@ -9,8 +9,8 @@ export default defineConfig({
   // Test directory where all test files are located
   testDir: './tests',
 
-  // Test timeout (60 seconds for API calls)
-  timeout: 60 * 1000,
+  // Test timeout (150 seconds to accommodate 100 second API timeout)
+  timeout: 150 * 1000,
 
   // Test file glob patterns - Include .ts, .spec.ts, .test.ts files only
   testMatch: '**/*.spec.ts',

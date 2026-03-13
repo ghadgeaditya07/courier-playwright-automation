@@ -6,6 +6,13 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Test artifacts
+/allure-results/
+/reports/
+/.playwright-mcp/
+/data/TestDataDump.xlsx
+
 # Environment Variables
 .env
 .env.local

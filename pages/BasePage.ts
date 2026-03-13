@@ -13,10 +13,89 @@ export class BasePage {
   }
 
   /**
+   * Highlight an element in yellow for visibility during test execution
+   */
+  async highlightElement(selector: string): Promise<void> {
+    try {
+      await this.page.evaluate((sel) => {
+        const elements = document.querySelectorAll(sel);
+        if (elements.length > 0) {
+          const element = elements[0] as HTMLElement;
+          element.style.border = '3px solid yellow';
+          element.style.backgroundColor = 'rgba(255, 255, 0, 0.3)';
+          element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }, selector);
+      // Small delay to show the highlight
+      await this.page.waitForTimeout(300);
+    } catch (error) {
+      // Continue even if highlighting fails
+      console.log(`Could not highlight element: ${selector}`);
+    }
+  }
+
+  /**
+   * Remove highlight from an element
+   */
+  async removeHighlight(selector: string): Promise<void> {
+    try {
+      await this.page.evaluate((sel) => {
+        const elements = document.querySelectorAll(sel);
+        if (elements.length > 0) {
+          const element = elements[0] as HTMLElement;
+          element.style.border = '';
+          element.style.backgroundColor = '';
+        }
+      }, selector);
+    } catch (error) {
+      // Continue even if removal fails
+      console.log(`Could not remove highlight from element: ${selector}`);
+    }
+  }
+
+  /**
+   * Highlight element using Playwright Locator with yellow border
+   */
+  async highlightLocator(locator: any): Promise<void> {
+    try {
+      await locator.evaluate((element: HTMLElement) => {
+        element.style.border = '3px solid yellow';
+        element.style.backgroundColor = 'rgba(255, 255, 0, 0.3)';
+        element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+      // Small delay to show the highlight
+      await this.page.waitForTimeout(300);
+    } catch (error) {
+      // Continue even if highlighting fails
+      console.log(`Could not highlight locator element`);
+    }
+  }
+
+  /**
+   * Remove highlight from locator-based element
+   */
+  async removeHighlightLocator(locator: any): Promise<void> {
+    try {
+      if (await locator.count() > 0) {
+        await locator.evaluate((element: HTMLElement) => {
+          element.style.border = '';
+          element.style.backgroundColor = '';
+        }).catch(() => {});
+      }
+    } catch (error) {
+      // Continue even if removal fails (element may be stale after navigation)
+    }
+  }
+
+  /**
    * Navigate to a URL
    */
   async goto(url: string): Promise<void> {
-    await this.clearCache();
+    // Only clear cache if we're not on about:blank (initial page)
+    const currentUrl = this.page.url();
+    if (currentUrl && currentUrl !== 'about:blank') {
+      await this.clearCache();
+    }
     await this.page.goto(url, { waitUntil: 'networkidle' });
   }
 
@@ -35,10 +114,13 @@ export class BasePage {
   }
 
   /**
-   * Click on an element
+   * Click on an element with highlighting
    */
   async click(selector: string): Promise<void> {
+    console.log(`Clicking element: ${selector}`);
+    await this.highlightElement(selector);
     await this.page.click(selector);
+    await this.removeHighlight(selector);
   }
 
   /**
@@ -86,7 +168,7 @@ export class BasePage {
   }
 
   /**
-   * Wait for overlay to disappear and then click element
+   * Wait for overlay to disappear and then click element with highlighting
    * Handles CDK and Material Design overlays
    */
   async waitForOverlayAndClick(selector: string, timeout: number = 10000): Promise<void> {
@@ -97,22 +179,34 @@ export class BasePage {
     const locator = this.page.locator(selector).first();
     await locator.waitFor({ state: 'visible', timeout });
 
+    // Highlight element before clicking
+    console.log(`Waiting for overlay and clicking element: ${selector}`);
+    await this.highlightElement(selector);
+
     // Click with force as fallback
     await locator.click({ force: true });
+    await this.removeHighlight(selector);
   }
 
   /**
-   * Fill input field
+   * Fill input field with highlighting
    */
   async fill(selector: string, value: string): Promise<void> {
+    console.log(`Filling element: ${selector} with value: ${value}`);
+    await this.highlightElement(selector);
     await this.page.fill(selector, value);
+    await this.removeHighlight(selector);
   }
 
   /**
-   * Get element text
+   * Get element text with highlighting
    */
   async getText(selector: string): Promise<string> {
-    return await this.page.textContent(selector) || '';
+    console.log(`Getting text from element: ${selector}`);
+    await this.highlightElement(selector);
+    const text = await this.page.textContent(selector) || '';
+    await this.removeHighlight(selector);
+    return text;
   }
 
   /**

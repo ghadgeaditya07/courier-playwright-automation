@@ -39,7 +39,9 @@ export class HomePage extends BasePage {
       // Step 1: Click the facility dropdown to open options
       console.log(`Step 1: Clicking facility dropdown...`);
       const dropdown = this.page.locator(this.facilityDropdownTrigger).first();
+      await this.highlightLocator(dropdown);
       await dropdown.click({ force: true });
+      await this.removeHighlightLocator(dropdown);
       console.log('✓ Facility dropdown opened');
 
       // Step 2 : Wait for options to render
@@ -59,7 +61,9 @@ export class HomePage extends BasePage {
 
       // Step 4: Click the facility option
       console.log(`Step 4: Clicking facility option...`);
+      await this.highlightLocator(facilityOption);
       await facilityOption.click({ force: true });
+      await this.removeHighlightLocator(facilityOption);
       console.log(`✓ Facility option clicked`);
 
       // Step 5: Wait for dropdown to close
@@ -69,13 +73,15 @@ export class HomePage extends BasePage {
       // Step 6: Click "Select Facility" button to confirm
       console.log('Step 6: Clicking "Select Facility" button...');
       const confirmButton = this.page.locator(this.selectFacilityButton);
+      await this.highlightLocator(confirmButton);
       await confirmButton.click({ force: true });
+      await this.removeHighlightLocator(confirmButton);
       console.log('✓ Select Facility button clicked');
 
       // Step 7: Wait for selection to complete
       console.log('Step 7: Waiting for facility selection to complete...');
       await this.page.waitForTimeout(2000);
-      await this.page.reload();
+      await this.page.waitForLoadState('networkidle');
 
       console.log(`✓✓✓ Facility "${facilityName}" selected and confirmed successfully!\n`);
     } catch (error) {

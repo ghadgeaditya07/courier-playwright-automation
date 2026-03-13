@@ -5,6 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "playwright test",
+    "test:web": "playwright test tests/web",
+    "test:mobile": "playwright test tests/mobile",
     "test:master": "playwright test --grep @master",
     "test:sanity": "playwright test --grep @sanity",
     "test:regression": "playwright test --grep @regression",
@@ -21,7 +23,8 @@
     "allure:open": "allure open ./allure-report",
     "allure:clean": "rm -rf ./allure-results ./allure-report",
     "test:clean": "rm -rf ./reports ./test-results",
-    "test:ci": "playwright test --workers=1 --reporter=json,html,allure-playwright"
+    "test:ci": "playwright test --workers=1 --reporter=json,html,allure-playwright",
+    "appium:start": "appium --address 0.0.0.0 --port 4723"
   },
   "keywords": [
     "playwright",
@@ -41,8 +44,11 @@
   },
   "dependencies": {
     "@faker-js/faker": "^10.3.0",
+    "@wdio/types": "^9.25.0",
+    "appium": "^3.2.2",
     "csv-parse": "^6.1.0",
     "dotenv": "^16.4.5",
+    "webdriverio": "^9.25.0",
     "xlsx": "^0.18.5"
   }
 }
